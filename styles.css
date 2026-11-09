@@ -1,19 +1,58 @@
-.task{
+.result{
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.pokemon-pair{
+    display: flex;
+    gap: 10px;
+    border: 1px solid black;
+}
+.rmButton{
+    display: block;
+    padding: 10px;
+    cursor: pointer;
+    margin: 5px;
+    margin-left: auto;
+}
+.pokemon{
+    flex: 1;
     padding:10px;
-    margin:5px;
-    display:flex;
-    justify-content: space-between;
-    background-color: bisque;
+    border: 1px solid grey;
+    background-color: rgb(255, 213, 242);
+    text-align: center;
+}
+.pokemon span{
+    display: block;
+    margin: 8px 0;
 }
 
-.completed{
-    background-color: bisque;
-    text-decoration: line-through;
+.pokemon-name{
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.pokemon-types{
+    color:navy;
+    font-size: 15px;
 }
 
-.error{
+.pokemon-stats{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pokemon img{
+    width: 120px;
+    height: 120px;
+    object-fit:contain;
+    display:inline;
+}
+
+.error:not(:empty){
     color: red;
-    display: none;
+    border: 1px dotted black;
+    padding: 10px;
 }
 
 body{
